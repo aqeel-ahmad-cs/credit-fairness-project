@@ -1,0 +1,10 @@
+# Pinned to versions verified to run all three notebooks end-to-end without errors.
+pandas==3.0.3
+numpy==2.4.6
+scikit-learn==1.9.0
+shap==0.52.0
+fairlearn==0.14.0
+matplotlib==3.11.0
+seaborn==0.13.2
+jupyter==1.1.1
+nbformat==5.10.4
